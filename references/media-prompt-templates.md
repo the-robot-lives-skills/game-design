@@ -200,7 +200,7 @@ tags: [environment, tileset, pixel-art]
 ### UI Icon (SVG)
 
 ```yaml
-# ui/<icon-name>.media.prompt
+# references/ui/<icon-name>.media.prompt
 schema: "0.4"
 id: ui-<icon-name>
 type: svg
@@ -223,7 +223,7 @@ tags: [ui, icon, svg]
 ### UI Screen Mockup
 
 ```yaml
-# ui/<screen-name>.media.prompt
+# references/ui/<screen-name>.media.prompt
 schema: "0.4"
 id: ui-<screen-name>
 type: html

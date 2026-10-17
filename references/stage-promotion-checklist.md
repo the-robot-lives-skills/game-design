@@ -22,7 +22,7 @@ Before writing any content, create the directory structure per [game-concept-dir
 - [ ] `world/` directory with world-bible.md, geography/, factions/, bestiary/, items/, lore/
 - [ ] `narrative/` directory with story-spine.md, characters/, quests/, dialogue/
 - [ ] `players/` directory with persona-mapping.md, player-journeys/, user-stories/
-- [ ] `production/` directory with team-plan.md, milestone-schedule.md, budget-breakdown.md, tech-stack.md, risk-register.md
+- [ ] `references/production/` directory with team-plan.md, milestone-schedule.md, budget-breakdown.md, tech-stack.md, risk-register.md
 - [ ] `assets/` directory with art-direction.md, audio-direction.md, prompts/, references/
 
 ---
@@ -116,11 +116,11 @@ Formalize player personas and user stories into discrete files.
 
 Formalize production estimates into discrete documents.
 
-- [ ] `production/team-plan.md` — Roles × headcount × phase × cost
-- [ ] `production/milestone-schedule.md` — Monthly milestones with deliverables
-- [ ] `production/budget-breakdown.md` — Per-category budget with contingency
-- [ ] `production/tech-stack.md` — Engine, backend, tools, CI/CD, platform targets
-- [ ] `production/risk-register.md` — Top 5+ risks with probability, impact, mitigation
+- [ ] `references/production/team-plan.md` — Roles × headcount × phase × cost
+- [ ] `references/production/milestone-schedule.md` — Monthly milestones with deliverables
+- [ ] `references/production/budget-breakdown.md` — Per-category budget with contingency
+- [ ] `references/production/tech-stack.md` — Engine, backend, tools, CI/CD, platform targets
+- [ ] `references/production/risk-register.md` — Top 5+ risks with probability, impact, mitigation
 
 ---
 

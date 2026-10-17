@@ -1,6 +1,6 @@
 # Media Prompt Guide for Game Assets
 
-> **Canonical convention:** This guide covers a Markdown-body authoring variant. The canonical YAML v0.4 `.media.prompt` schema lives at [`asset-prompt-payload-schema`](../../shared/asset-prompt-payload-schema.md); the **media-generator** skill ([`SKILL.md`](../../media-generator/SKILL.md)) is its authoring + runtime home.
+> **Canonical convention:** This guide covers a Markdown-body authoring variant. The canonical YAML v0.4 `.media.prompt` schema lives at [`asset-prompt-payload-schema`](../../../../shared/asset-prompt-payload-schema.md); the **media-generator** skill ([`SKILL.md`](../../../content-services/media-generator/SKILL.md)) is its authoring + runtime home.
 
 How to write `.media.prompt` files that produce consistent, usable game art assets, audio direction, and marketing materials. These files are structured generation requests — not raw prompts — designed to be processed by AI image, audio, and video generation tools.
 
@@ -12,7 +12,7 @@ How to write `.media.prompt` files that produce consistent, usable game art asse
 assets/prompts/{category}/{asset-name}.media.prompt
 ```
 
-**Categories:** `characters/`, `environments/`, `creatures/`, `items/`, `ui/`, `marketing/`, `audio/`
+**Categories:** `characters/`, `environments/`, `creatures/`, `items/`, `references/ui/`, `marketing/`, `audio/`
 
 **Naming rules:**
 - Kebab-case: `shadow-blade-chimera.media.prompt`

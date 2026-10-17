@@ -81,7 +81,7 @@ stage/{slug}/
 │       ├── social.md                 # User stories: multiplayer/social category
 │       └── accessibility.md          # User stories: accessibility/QoL category
 │
-├── production/
+├── references/production/
 │   ├── team-plan.md                  # Roles, headcount, phase allocation, cost
 │   ├── milestone-schedule.md         # Monthly milestones from pre-prod through live ops
 │   ├── budget-breakdown.md           # Per-category budget with contingency
@@ -102,7 +102,7 @@ stage/{slug}/
     │   │   └── {creature-name}.media.prompt        # Creature concept art
     │   ├── items/
     │   │   └── {item-category}.media.prompt        # Item icons or concept art
-    │   ├── ui/
+    │   ├── references/ui/
     │   │   ├── hud-mockup.media.prompt             # HUD/UI concept
     │   │   ├── main-menu.media.prompt              # Main menu mockup
     │   │   └── inventory-screen.media.prompt       # Inventory/shop UI

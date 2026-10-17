@@ -244,7 +244,7 @@ steps:
       Author .media.prompt YAML files for each needed asset.
       Use depends_on for art pipeline chains (e.g., base portrait → action pose → key art).
       Set appropriate service, model, dimensions, and provider_options per asset type.
-      Organize into prompts/ directory structure (characters/, environments/, ui/, audio/, video/, prototypes/, diagrams/).
+      Organize into prompts/ directory structure (characters/, environments/, references/ui/, audio/, video/, prototypes/, diagrams/).
       Reference media-prompt-templates.md for game-specific prompt patterns.
     output: media_prompt_files
 
