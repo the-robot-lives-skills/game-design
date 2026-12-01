@@ -539,7 +539,7 @@ plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana /
 `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan + prompts** →
 generate → agent critique + user feedback loop → proceed only with the
 user-selected direction. Tool detection: `generate-media-prompt` CLI first,
-npl-mcp media tool when live, inline SVG/HTML fallback with disclosed downgrade.
+MCP media tool when live, inline SVG/HTML fallback with disclosed downgrade.
 
 This skill's mockups: environment, character, and UI-skin direction boards.
 Gate trigger: art-direction milestones (stage-promotion art section, key art, or locking visual style before asset production).
